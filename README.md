@@ -18,6 +18,8 @@ Break because I was ill
 
 30/11/26: Start writing LR R code. Rest of day was exam revision.
 
-01/12/26: Added version history to GitHub and finishing off LR.
+01/12/26: Added version history to GitHub, finishing off first draft LR. Started on random forest with R code.
 
-I plan to take a break until after my exam for revision. I have an extension until the 18th to facilitate this.
+02/12/26: Received feedback for mini project so I took time to read it and polish off this project based on suggestions. Added log odds in LR and a small part on removing duplicate rows. Finished random forest work and did a write up in Word.
+
+I plan to take a break on doing extended project hours until after my exam for revision. I have an extension until the 18th to facilitate this. as of 02/12 I have completed 5 pages of the report and I am satisfied that I can finish it all before the deadlne.
