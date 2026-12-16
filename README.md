@@ -30,4 +30,8 @@ I took a break on the project until after my exam for revision. I have an extens
 
 12/12/26: finished SVM, code and write-up. Reading notes on neural network.
 
-13/12/26: 
+13/12/26: wrote R code for neural network.
+
+15/12/26: wrote up neural network in the report then wrote conclusion. Report is finished.
+
+
