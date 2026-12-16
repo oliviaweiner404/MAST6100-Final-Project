@@ -2,6 +2,10 @@
 
 This repository contains the files relating to my final project for Machine Learning and Deep Learning
 
+data branch is files used in the submission
+
+main branch is other work
+
 Chosen Dataset: Telco Churn Data (https://www.kaggle.com/datasets/blastchar/telco-customer-churn/data)
 
 Activity Log
