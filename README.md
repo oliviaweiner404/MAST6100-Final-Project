@@ -36,6 +36,8 @@ I took a break on the project until after my exam for revision. I have an extens
 
 13/12/26: wrote R code for neural network.
 
-15/12/26: wrote up neural network in the report then wrote conclusion. Report is finished.
+15/12/26: wrote up neural network in the report then wrote conclusion. Report is finished...
+
+16/12/26: ...or is it? Read the brief, added section on LDA and QDA (classical models). Wrote presentation slides.
 
 
