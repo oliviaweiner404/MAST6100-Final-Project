@@ -1,7 +1,5 @@
 # MAST6100-Final-Project
 
-This repository contains the files relating to my final project for Machine Learning and Deep Learning
-
 data branch is files used in the submission
 
 main branch is other work
@@ -38,6 +36,8 @@ I took a break on the project until after my exam for revision. I have an extens
 
 15/12/26: wrote up neural network in the report then wrote conclusion. Report is finished...
 
-16/12/26: ...or is it? Read the brief, added section on LDA and QDA (classical models). Wrote presentation slides.
+16/12/26: ...or is it? Read the brief, added section on LDA and QDA (classical models). Wrote presentation slides. Report is finally finished!
 
+17/12/26: finished R comments and prepared files for submission.
 
+I am a beginner at GitHub and I hope that my commits were enough, I know that most of them were short and not structured like the commits in the document but this activity log has a daily account of everything meaningful that I did on the project which I hope is sufficient to get a high mark on this component. I read the document on Moodle a bit too late as I have been concentrating on the report and code.
